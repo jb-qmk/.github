@@ -21,6 +21,7 @@ Each module can be used independently of my keyboards and keymaps.
 | Chat Mode         | Write multiline messages and AI prompts without accidentally submitting them.         | https://github.com/jb-qmk/chat_mode         |
 | Help              | Turn your keyboard into its own reference manual and diagnostic tool.                 | https://github.com/jb-qmk/help              |
 | LED State Machine | Virtual LEDs: share physical status LEDs between independent firmware features.       | https://github.com/jb-qmk/led_state_machine |
+| RGB State Machine | Share RGB Matrix LEDs between independent firmware features, each with its own colour animation. | https://github.com/jb-qmk/rgb_state_machine |
 | Secrets           | Store passwords directly in your keyboard, with optional password-protected playback. | https://github.com/jb-qmk/secrets           |
 
 ### Keyboard firmware and userspace
@@ -69,6 +70,22 @@ the same physical LED without interfering with each other's state.
 Once the hardware is integrated, adding a new visual indication does not require changing the existing ones.
 
 Available as the standalone LED State Machine Community Module.
+
+### Shared RGB key lighting
+
+**Independent indications. Shared RGB LEDs.**
+
+The same Enter key can indicate Chat Mode in green, act as a red mouse button
+on another layer, blink during macro recording and briefly flash on a keypress.
+
+Each feature manages its own state and colour animation without having to
+coordinate with the others, save previous colours or restore them.
+
+An indication can cover a single key or an entire functional group, selected
+by keycodes rather than hardware-specific LED indices. Wherever no indication
+is active, the normal RGB Matrix animation remains visible.
+
+Available as the standalone RGB State Machine Community Module.
 
 ### Password storage
 
