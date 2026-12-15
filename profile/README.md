@@ -198,6 +198,22 @@ Secret playback and erase keys are excluded from macro recording.
 
 Implemented in the userspace-specific `macro_feedback` module.
 
+### Personal typing adaptations
+
+**Adapt the keyboard to the way I type.**
+
+After decades of using keyboards, I still make recurring mistakes involving the timing and order of keystrokes.
+
+Programmable keyboards allow me to address these particular typing habits directly in firmware.
+
+#### Dropshift with acronym exceptions
+
+Dropshift corrects mistakes such as `HEllo` or `COmputer` caused by releasing Shift too late.
+
+However, intentional uppercase sequences such as `PR` or `TCP` should remain intact. My customization introduces a personal list of exceptions and extends the correction to international letters entered using AltGr.
+
+These adaptations are specific to my typing habits and remain part of my personal userspace.
+
 ### Automatic keyboard state reset
 
 A keyboard with multiple layers, modes and temporary states can sometimes end up in a state you no longer remember.
