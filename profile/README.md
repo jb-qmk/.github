@@ -20,6 +20,7 @@ Each module can be used independently of my keyboards and keymaps.
 
 | Module            | What it does                                                                                     | Repository                                  |
 |-------------------|--------------------------------------------------------------------------------------------------|---------------------------------------------|
+| Autocorrect       | Multilingual autocorrection with international characters and dictionaries of up to 256 KiB.     | https://github.com/jb-qmk/autocorrect       |
 | Chat Mode         | Write multiline messages and AI prompts without accidentally submitting them.                    | https://github.com/jb-qmk/chat_mode         |
 | Help              | Turn your keyboard into its own reference manual and diagnostic tool.                            | https://github.com/jb-qmk/help              |
 | LED State Machine | Virtual LEDs: share physical status LEDs between independent firmware features.                  | https://github.com/jb-qmk/led_state_machine |
@@ -34,6 +35,21 @@ Each module can be used independently of my keyboards and keymaps.
 | https://github.com/jb-qmk/qmk | External Userspace, Keychron hardware support, Bluetooth drivers, keymaps, module integration and additional customizations. |
 
 ## Features and ideas
+
+### International autocorrection
+
+Your dictionary. Your keyboard. Every computer.
+
+Why should autocorrection be limited to English? Correct typing mistakes involving international letters such as
+`ąćęłńóśżź`, `äöü` or `áéíóúñ`, including mistakes in which the wrong diacritic was entered. Combine multiple languages
+and personal corrections in a single dictionary that travels with your keyboard, without installing or synchronizing
+software on every computer.
+
+The module extends the dictionary capacity beyond the 64 KiB limit of built-in QMK Autocorrect, supporting up to 256 KiB
+on suitable hardware. My everyday keyboard currently carries 11,893 correction rules in a 160 KiB dictionary, including
+Polish, English and my own recurring typing mistakes.
+
+Available as a standalone Community Module.
 
 ### Chat Mode
 
@@ -210,7 +226,8 @@ Programmable keyboards allow me to address these particular typing habits direct
 
 Dropshift corrects mistakes such as `HEllo` or `COmputer` caused by releasing Shift too late.
 
-However, intentional uppercase sequences such as `PR` or `TCP` should remain intact. My customization introduces a personal list of exceptions and extends the correction to international letters entered using AltGr.
+However, intentional uppercase sequences such as `PR` or `TCP` should remain intact. My customization introduces a
+personal list of exceptions and extends the correction to international letters entered using AltGr.
 
 These adaptations are specific to my typing habits and remain part of my personal userspace.
 
